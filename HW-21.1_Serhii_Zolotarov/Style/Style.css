@@ -1,0 +1,14 @@
+nav a {color: orange; border: 2px solid orange; padding: 4px}
+p {color:white;
+}
+p a { color: orange;border: 2px solid orange; padding: 4px }
+.yelowp {color: yellow; background: blue;}
+.rogue{color: purple;}
+.wizard{color: blue;}
+.druid{color: green;}
+.barbarian{color: red}
+.fighter{color: orange;}
+.ranger{color: darkgreen;}
+.paladin{color: gold;}
+.cleric{color: lightblue;}
+.warlock{color: violet;}
